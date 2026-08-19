@@ -9,5 +9,7 @@
 )
 # Utility Commands 
 \! cls\
-mysql -u root -p --database library_db > "G:\Xampp\dev\IT30B\backup\date_db_name.sql"
+mysql -u root -p --databases library_db > "G:\Xampp\dev\IT30B\backup\date_db_name.sql"
+
+
 
