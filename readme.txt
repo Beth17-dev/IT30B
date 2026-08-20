@@ -11,5 +11,15 @@
 \! cls\
 mysql -u root -p --databases library_db > "G:\Xampp\dev\IT30B\backup\date_db_name.sql"
 
+mysql -u root -p --databases library_db > "G:\Xampp\dev\IT30B\backup\(date + %Y%m%d_%H%M%S)_library_db.sql"
 
+mysqldump -u root -p --databases library_db>
 
+G:\Xampp\dev\IT30B\backup\
+%date:~-
+4%%date:~4,
+2%%date:~7,
+2%_%time:~0,
+2%%time:~3,
+2%%time:~6,
+2%_library_db.sql"
